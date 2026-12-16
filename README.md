@@ -1,14 +1,13 @@
 # Multi-angle capture gauges
 
-Small, standalone tools built to **gauge** a multi-angle video capture project while doing it: live readouts
-that show whether each camera, take and pose matches what the task asks for, before anything is submitted.
+I rarely see people show the tooling they build to gauge their work on complex action-tasking projects, so this
+is what I came up with for a multi-angle video capture project: live readouts that show whether each camera, take
+and pose matches the task spec, instead of judging it by eye.
 
-They are a simple example of how purpose-built tooling can act as a gauge when completing a complex task:
-instead of judging angles, framing and repeat poses by eye, each requirement gets a number or an overlay
-you can check in real time.
+My setup records up to **eight PTZ camera angles simultaneously**. The gauges here were used with three to four
+OBSBOT cameras (Tail Air, Tiny 2) on Linux; any UVC camera works.
 
-The rig this was built on records **up to 8 PTZ camera angles simultaneously**. The gauges here were used with
-three to four OBSBOT cameras (Tail Air, Tiny 2) on Linux; any UVC camera works.
+**Demo:** [demo/gauges-demo.mp4](demo/gauges-demo.mp4)
 
 ## The task, in short
 
@@ -64,7 +63,3 @@ python azimuth_check.py takes/set_*.mp4 --cam1 front
 ```
 
 Recordings go to `gauges/takes/` and `gauges/recordings/` (H.264 High, 1080p, 30 fps constant).
-
-## Demo
-
-`demo/` holds a short recording of the gauges in use: simultaneous recording, live azimuth and the outline guide.
