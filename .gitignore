@@ -1,0 +1,11 @@
+gauges/models/
+gauges/recordings/
+gauges/takes/
+gauges/refs/
+gauges/logs/
+gauges/cameras.conf
+gauges/tailair-lock
+__pycache__/
+*.mp4
+!demo/*.mp4
+condaenv.*.requirements.txt
