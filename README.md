@@ -2,7 +2,7 @@
 
 I rarely see people show the tooling they build to gauge their work on complex action-tasking projects, so this
 is what I came up with for a multi-angle video capture project: live readouts that show whether each camera, take
-and pose matches the task spec, instead of judging it by eye.
+and pose matches the task spec, instead of judging it blindly. 
 
 My setup records up to **eight PTZ camera angles simultaneously**. The gauges here were used with three to four
 OBSBOT cameras (Tail Air, Tiny 2) on Linux; any UVC camera works.
