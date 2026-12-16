@@ -7,7 +7,7 @@ and pose matches the task spec, instead of judging it by eye.
 My setup records up to **eight PTZ camera angles simultaneously**. The gauges here were used with three to four
 OBSBOT cameras (Tail Air, Tiny 2) on Linux; any UVC camera works.
 
-**Demo:** [demo/gauges-demo.mp4](demo/gauges-demo.mp4)
+[![Demo: live azimuth, outline guide and record-all](https://img.youtube.com/vi/csfhP5Ipoe8/maxresdefault.jpg)](https://youtu.be/csfhP5Ipoe8)
 
 ## The task, in short
 

@@ -7,5 +7,4 @@ gauges/cameras.conf
 gauges/tailair-lock
 __pycache__/
 *.mp4
-!demo/*.mp4
 condaenv.*.requirements.txt
